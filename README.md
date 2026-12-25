@@ -9,7 +9,7 @@ A GitHub Action for sending job notifications
 - [Quick Start](#quick-start)
 - [Advanced usage](#advanced-usage)
   - [Customize message](#customize-message)
-  - [Overwrite repository link](#overwrite-repository-link)
+  - [Overwrite repository and status](#overwrite-repository-and-status)
 - [Development](#development)
   - [Testing](#testing)
   - [Commit messages](#commit-messages)
@@ -33,7 +33,7 @@ steps:
 
 By default, the notification uses the latest commit message. You can overwrite that using the `message` field. 
 
-To test the message formating, use the [Block Kit Builder](https://app.slack.com/block-kit-builder/).
+To test the message formatting, use the [Block Kit Builder](https://app.slack.com/block-kit-builder/).
 
 ```yaml
 steps:
@@ -61,7 +61,7 @@ steps:
       channel: test-release-notification
       repository: scribd/scribd-api-ruby
 ```
-Additionally, `status` can be set explicitly to `success`, `failure` or another custom value to override the default behavior of using status of the job calling this action.
+Additionally, `status` can be set explicitly to `success`, `failure` or another custom value to override the default behavior of using the status of the job calling this action.
 
 ```yaml
 steps:
